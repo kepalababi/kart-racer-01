@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Drift — Ember Bay Grand Prix</title>
+<meta name="description" content="An original offline kart racer: eight karts, three laps around a lantern-lit harbour circuit, drift boost, item boxes and oil slicks.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern Drift kart racing game"></canvas>
+  <div id="touch" aria-hidden="true">
+    <div class="cluster left">
+      <button data-touch="left" type="button">◀</button>
+      <button data-touch="right" type="button">▶</button>
+    </div>
+    <div class="cluster right">
+      <button data-touch="drift" type="button">DRIFT</button>
+      <button data-touch="item" type="button">ITEM</button>
+      <button data-touch="brake" type="button">▼</button>
+      <button data-touch="gas" type="button">▲</button>
+    </div>
+  </div>
+  <p id="hint">WASD / arrows drive · SHIFT drift · SPACE item · P pause · R restart · M mute</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
